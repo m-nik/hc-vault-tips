@@ -26,4 +26,5 @@ vault list auth/approle/role
 # userpass
 ```
 vault auth enable userpass
+vault auth enable -path=local userpass
 ```
