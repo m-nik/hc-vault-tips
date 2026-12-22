@@ -37,3 +37,8 @@ vault read auth/userpass/users/steve
 ```
 vault policy list
 ```
+
+# List tokens
+```
+vault list auth/token/accessors
+```
