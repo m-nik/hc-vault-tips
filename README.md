@@ -19,4 +19,7 @@ vault read /auth/approle/role/engineering/role-id
 vault write -f auth/approle/role/engineering/secret-id
 # Get a login token 
 vault write auth/approle/login -format=json role_id=52a070b5-b93d-5b56-85ba-71bea17b1219 secret_id=7fc00d91-1d42-0428-b51d-851a34d4de0f
+
+# list roles
+vault list auth/approle/role
 ```
