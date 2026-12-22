@@ -1,3 +1,8 @@
+# status
+```
+vault status
+```
+
 # Login
 
 ```
