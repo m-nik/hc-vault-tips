@@ -11,3 +11,6 @@ vault auth enable approle
 ```
 vault write /auth/approle/role/engineering policies=engineering-policy 
 ```
+```
+vault read /auth/approle/role/engineering
+```
