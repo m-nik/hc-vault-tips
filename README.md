@@ -28,3 +28,9 @@ vault list auth/approle/role
 vault auth enable userpass
 vault auth enable -path=local userpass
 ```
+
+
+# policies
+```
+vault policy list
+```
