@@ -38,7 +38,11 @@ vault read auth/userpass/users/steve
 vault policy list
 ```
 
-# List tokens
+# tokens
 ```
 vault list auth/token/accessors
+
+# create rioot token
+vault token create
 ```
+
