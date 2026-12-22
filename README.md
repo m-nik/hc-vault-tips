@@ -64,3 +64,9 @@ vault token revoke -accessor PwkcxrQqVk5huFLE2OEvzf2E
 vault token create -use-limit=1
 ```
 
+# kv store
+```
+vault kv list kv/apps/hr/employee
+vault kv get kv/apps/hr/employee/001
+vault kv put kv/apps/hr/employee/001 id=402948100
+```
