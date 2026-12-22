@@ -41,6 +41,7 @@ vault read auth/userpass/users/steve
 # policies
 ```
 vault policy list
+vault policy read default
 ```
 
 # tokens
