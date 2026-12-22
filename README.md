@@ -14,4 +14,9 @@ vault write /auth/approle/role/engineering policies=engineering-policy
 vault write /auth/approle/role/engineering token_ttl=24h token_max_ttl=300h
 vault read /auth/approle/role/engineering
 vault read /auth/approle/role/engineering/role-id
+
+# generate approle secret-id
+vault write -f auth/approle/role/engineering/secret-id
+# Get a login token 
+vault write auth/approle/login -format=json role_id=52a070b5-b93d-5b56-85ba-71bea17b1219 secret_id=7fc00d91-1d42-0428-b51d-851a34d4de0f
 ```
