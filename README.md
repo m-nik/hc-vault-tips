@@ -45,8 +45,14 @@ vault list auth/token/accessors
 # create rioot token
 vault token create
 
-#
+# show token 
 vault token lookup -accessor PwkcxrQqVk5huFLE2OEvzf2E
+# Revoke token
 vault token revoke -accessor PwkcxrQqVk5huFLE2OEvzf2E
+# or 
+vault token revoke -accessor PwkcxrQqVk5huFLE2OEvzf2E
+
+# single use token
+vault token create -use-limit=1
 ```
 
