@@ -23,3 +23,7 @@ vault write auth/approle/login -format=json role_id=52a070b5-b93d-5b56-85ba-71be
 # list roles
 vault list auth/approle/role
 ```
+# userpass
+```
+vault auth enable userpass
+```
