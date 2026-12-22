@@ -44,5 +44,8 @@ vault list auth/token/accessors
 
 # create rioot token
 vault token create
+
+#
+vault token lookup -accessor PwkcxrQqVk5huFLE2OEvzf2E
 ```
 
