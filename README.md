@@ -26,7 +26,10 @@ vault list auth/approle/role
 # userpass
 ```
 vault auth enable userpass
-vault auth enable -path=local userpass
+vault auth enable userpass
+vault list auth/userpass/users
+vault write auth/userpass/users/steve password=pass__a token_ttl=8h policies=cloud-policy
+vault read auth/userpass/users/steve
 ```
 
 
