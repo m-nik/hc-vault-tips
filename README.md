@@ -42,6 +42,8 @@ vault read auth/userpass/users/steve
 ```
 vault policy list
 vault policy read default
+vault policy write my-policy ./my-policy.hcl
+vault policy delete my-policy
 ```
 
 # tokens
