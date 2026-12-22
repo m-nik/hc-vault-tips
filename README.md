@@ -47,5 +47,6 @@ vault token create
 
 #
 vault token lookup -accessor PwkcxrQqVk5huFLE2OEvzf2E
+vault token revoke -accessor PwkcxrQqVk5huFLE2OEvzf2E
 ```
 
