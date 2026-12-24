@@ -78,6 +78,9 @@ vault enable kv
 vault kv list kv/apps/hr/employee
 vault kv get kv/apps/hr/employee/001
 vault kv put kv/apps/hr/employee/001 id=402948100
+vault kv put kv/apps/hr/employee/002 user=joe pass=Pass2
+vault kv put kv/apps/hr/employee/003 @secrets.json
+
 
 # enable kv version 2
 vault enable kv-v2
