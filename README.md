@@ -63,6 +63,9 @@ vault token revoke -accessor PwkcxrQqVk5huFLE2OEvzf2E
 
 # single use token
 vault token create -use-limit=1
+
+# create batch token(does not have accessor and not listed in auth/token/accessors)
+vault token create -type=batch -policy=vault-admin -ttl=1h
 ```
 
 # kv store
