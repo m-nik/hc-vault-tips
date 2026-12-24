@@ -99,5 +99,5 @@ vault kv enable-versioning kv/
 ```
 
 ```
-vault kv get -version=1 kv/apps/hr/employee/001
+vault kv get -version=1 kv/apps/db
 vault kv rollback -version=1 kv/apps/db
