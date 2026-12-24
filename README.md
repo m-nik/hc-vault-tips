@@ -83,4 +83,8 @@ vault kv put kv/apps/hr/employee/001 id=402948100
 vault enable kv-v2
 # or
 vault enable kv -version=2
+
+# upgrade to v2
+vault kv enable-versioning kv/
+
 ```
