@@ -73,15 +73,18 @@ vault token create -type=batch -policy=vault-admin -ttl=1h
 vault secrets list -detailed
 vault enable kv
 ```
-# kv store
+# kv v1
 ```
 vault kv list kv/apps/hr/employee
 vault kv get kv/apps/hr/employee/001
 vault kv put kv/apps/hr/employee/001 id=402948100
 vault kv put kv/apps/hr/employee/002 user=joe pass=Pass2
+# override all key-values:
+vault kv put kv/apps/hr/employee/002 api=abc
 vault kv put kv/apps/hr/employee/003 @secrets.json
-
-
+```
+# kv v2
+```
 # enable kv version 2
 vault enable kv-v2
 # or
