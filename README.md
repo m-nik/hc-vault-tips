@@ -80,7 +80,7 @@ vault enable kv
 # transit secret engine
 ```
 vault secrets enable transit
-
+vault write -f transit/keys/app01
 ```
 
 
