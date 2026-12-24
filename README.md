@@ -92,5 +92,7 @@ vault enable kv -version=2
 
 # upgrade to v2
 vault kv enable-versioning kv/
+```
 
 ```
+vault kv rollback -version=1 kv/apps/db
