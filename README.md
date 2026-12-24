@@ -48,6 +48,7 @@ vault policy delete my-policy
 
 # tokens
 ```
+# list issued tokens
 vault list auth/token/accessors
 
 # create rioot token
