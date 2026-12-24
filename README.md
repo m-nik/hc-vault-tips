@@ -81,6 +81,7 @@ vault enable kv
 ```
 vault secrets enable transit
 vault write -f transit/keys/app01
+vault write -f transit/keys/app02 type="rsa-4096"
 ```
 
 
