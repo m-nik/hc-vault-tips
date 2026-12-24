@@ -68,9 +68,19 @@ vault token create -use-limit=1
 vault token create -type=batch -policy=vault-admin -ttl=1h
 ```
 
+# secret managers
+```
+vault secrets list -detailed
+vault enable kv
+```
 # kv store
 ```
 vault kv list kv/apps/hr/employee
 vault kv get kv/apps/hr/employee/001
 vault kv put kv/apps/hr/employee/001 id=402948100
+
+# enable kv version 2
+vault enable kv-v2
+# or
+vault enable kv -version=2
 ```
