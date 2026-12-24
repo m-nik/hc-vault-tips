@@ -74,3 +74,30 @@ vault secrets list -detailed
 vault enable kv
 ```
 [kv-store](kv-store.md)
+
+
+
+# transit secret engine
+```
+vault secrets enable transit
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
