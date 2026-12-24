@@ -73,3 +73,4 @@ vault token create -type=batch -policy=vault-admin -ttl=1h
 vault secrets list -detailed
 vault enable kv
 ```
+[kv-store](kv-store)
