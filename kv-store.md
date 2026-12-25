@@ -37,4 +37,4 @@ vault kv undelete -versions=3 kv/apps/db
 vault kv destroy -version=3 kv/apps/db
 
 # get metadata
-vault kv get metadata kv/apps/db
+vault kv metadata get kv/apps/db
