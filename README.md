@@ -87,6 +87,10 @@ vault write transit/decrypt/app02 ciphertext="vault:v1:FfhgasdWrtsfs..."
 
 # rotate keys
 vault write -f transit/keys/app02/rotate
+
+
+# minimum decryption key version
+vault write -f transit/keys/app02/config min_decryption_key_version=4
 ```
 
 
