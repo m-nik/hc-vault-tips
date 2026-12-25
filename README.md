@@ -84,7 +84,11 @@ vault secrets enable transit
 [transit](transit.md)
 
 
-
+# TOTP
+```
+vault secrets enable totp
+```
+[totp](totp.md)
 
 
 
