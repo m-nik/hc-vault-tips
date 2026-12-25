@@ -71,27 +71,42 @@ vault token create -type=batch -policy=vault-admin -ttl=1h
 # secret managers
 ```
 vault secrets list -detailed
+```
+
+### kv secret engine
+```
 vault enable kv
 ```
 [kv-store](kv-store.md)
 
 
 
-# transit secret engine
+### Transit secret engine
 ```
 vault secrets enable transit
 ```
 [transit](transit.md)
 
 
-# TOTP
+### TOTP
 ```
 vault secrets enable totp
 ```
 [totp](totp.md)
 
 
+### AWS
+```
+vault secret enable aws
+```
+[aws](aws.md)
 
+
+### Database
+```
+vault secret enable database
+```
+[database](database.md)
 
 
 
