@@ -41,5 +41,6 @@ vault kv destroy -version=3 kv/apps/db
 ```
 vault kv metadata get kv/apps/db
 vault kv metadata put kv/apps/db note=blabla
+vault kv metadata delete kv/apps/db
 
 ```
