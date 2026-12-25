@@ -35,6 +35,11 @@ vault kv delete kv/apps/db
 vault kv undelete -versions=3 kv/apps/db
 # Permanent delete a version
 vault kv destroy -version=3 kv/apps/db
+```
 
-# get metadata
+# metadata
+```
 vault kv metadata get kv/apps/db
+vault kv metadata put kv/apps/db note=blabla
+
+```
