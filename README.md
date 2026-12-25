@@ -78,6 +78,9 @@ vault enable kv
 
 
 # transit secret engine
+```
+vault secrets enable transit
+```
 [transit](transit.md)
 
 
