@@ -32,5 +32,6 @@ vault kv get -version=1 kv/apps/db
 vault kv rollback -version=1 kv/apps/db
 # soft delete: can rollback/undelete
 vault kv delete kv/apps/db
+vault kv undelete -versions=3 kv/apps/db
 # Permanent delete a version
 vault kv destroy -version=3 kv/apps/db
