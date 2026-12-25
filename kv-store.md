@@ -2,18 +2,19 @@
 # kv v1
 ```
 vault kv list kv/apps/hr/employee
+vault kv put kv/apps/hr/employee/001 id=402948100
 vault kv get kv/apps/hr/employee/001
 vault kv get kv/apps/hr/employee/001 -format=json
-vault kv put kv/apps/hr/employee/001 id=402948100
 vault kv delete kv/apps/hr/employee/001
 vault kv put kv/apps/hr/employee/002 user=joe pass=Pass2
+vault kv put kv/apps/hr/employee/003 @secrets.json
+```
+# update KVs
+```
 # override all key-values:
 vault kv put kv/apps/hr/employee/002 api=abc
 # only update one kv
 vault kv patch kv/apps/hr/employee/002 user=john
-
-vault kv put kv/apps/hr/employee/003 @secrets.json
-
 ```
 # kv v2
 ```
